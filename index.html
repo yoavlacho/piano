@@ -47,6 +47,7 @@ body{margin:0;background:var(--bg);color:var(--fg);font-family:var(--font);overf
   direction:rtl;background:rgba(255,255,255,.88);color:var(--C2)}
 .heard{position:absolute;z-index:6;left:10px;bottom:10px;display:flex;align-items:center;gap:6px;direction:rtl;
   font:800 clamp(13px,3.4vw,18px) var(--font);background:#fff;border:3px solid var(--edge);border-radius:999px;padding:4px 12px 4px 6px;pointer-events:none}
+.heard[hidden]{display:none}
 .heard .hd{width:1.6em;height:1.6em;border-radius:50%;border:2px solid var(--edge)}
 .heard.ok{border-color:#2E7D32;box-shadow:0 0 0 3px #A5D6A7}
 .heard.bad{border-color:#C62828;animation:shake .35s}
